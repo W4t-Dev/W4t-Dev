@@ -1,39 +1,35 @@
-# Olá, eu sou o Igor Costa 👋
+# Igor Costa
 
-**Operação siderúrgica + Python e dados.** Trabalho há 8 anos na indústria do
-aço, hoje como classificador de materiais, e estou em transição para
-desenvolvimento e liderança — cursando Análise e Desenvolvimento de Sistemas
-e construindo software para problemas reais da operação.
+Trabalho em siderurgia desde 2018. Hoje sou classificador de materiais — na
+prática, cuido para cada material ir para o lugar certo dentro da planta.
 
-## 🚀 Projetos em destaque
+Fora do turno, curso Análise e Desenvolvimento de Sistemas na ULBRA (termino
+em 2027) e vou aprendendo Python, SQL e automação do jeito que funciona para
+mim: construindo projeto e usando.
 
-### ♻️ [Retorno Interno de Material](https://github.com/W4t-Dev/Retorno-interno-material-)
-Case de reaproveitamento de material interno em planta siderúrgica: projeto
-coautoral que transformou descarte em insumo do processo, com triagem na
-origem, critério de descarte e responsáveis por área. Inclui registro em SQL
-e dashboard Streamlit com dados simulados.
-**🚀 [Demonstração ao vivo](https://iwsdymsfiejffu7nzejmuq.streamlit.app/)**
-`Python` · `SQL` · `Streamlit` · `Melhoria contínua`
+## Projetos
 
-### 🃏 [CardScan TCG](https://github.com/W4t-Dev/Cardscan-tcg)
-Identificador de cartas de Pokémon e Magic: The Gathering usando APIs
-públicas (TCGdex e Scryfall), com preços em reais, aba de decks que analisa
-preço total, curva de mana e distribuição de cores e tipos, e decks salvos
-com exportação/importação. Em evolução: OCR e OpenCV para identificar a
-carta pela foto.
-**🚀 [Demonstração ao vivo](https://w4t-dev-cardscan-tcg-app-bihhke.streamlit.app/)**
-`Python` · `Streamlit` · `APIs REST` · `OpenCV`
+**[Retorno Interno de Material](https://github.com/W4t-Dev/Retorno-interno-material-)**
+Nasceu de um problema que eu e um colega vivíamos na operação: material
+aproveitável chegando misturado e acabando em descarte. A gente montou um
+processo de triagem na origem, com treinamento dos motoristas e responsável
+por área, para esse material voltar ao consumo interno. Aqui está a versão
+de portfólio, com dados simulados: registro em SQLite e dashboard em
+Streamlit, com filtros, meta e ranking das áreas.
+[Ver o dashboard](https://iwsdymsfiejffu7nzejmuq.streamlit.app/)
 
-## 🛠️ Tecnologias
+**[CardScan TCG](https://github.com/W4t-Dev/Cardscan-tcg)**
+Esse é por gosto mesmo, jogo Pokémon e Magic. O app identifica a carta,
+mostra edição, raridade e preço em reais, e tem uma aba para analisar deck
+(preço total, curva de mana, cores). Uso as APIs públicas da TCGdex e da
+Scryfall. A ideia é um dia identificar a carta pela foto, com OCR e OpenCV.
+[Ver o app](https://w4t-dev-cardscan-tcg-app-bihhke.streamlit.app/)
 
-Python · SQL · Streamlit · JavaScript/React · Git/GitHub · OpenCV · Power BI (em estudo)
+## O que uso e o que estou estudando
 
-## 🎯 Agora
+Python, SQL, Streamlit, JavaScript/React, Git e GitHub, OpenCV.
+Power BI está na fila.
 
-- Plano de 90 dias: SQL → Power BI → FastAPI, evoluindo os projetos acima
-- Evoluindo em desenvolvimento e dados para a indústria
+## Contato
 
-## 📫 Contato
-
-- LinkedIn: [igor-costa-de-oliveira](https://www.linkedin.com/in/igor-costa-de-oliveira)
-- GitHub: [@W4t-Dev](https://github.com/W4t-Dev)
+[LinkedIn](https://www.linkedin.com/in/igor-costa-de-oliveira)
