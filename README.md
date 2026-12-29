@@ -12,6 +12,7 @@ Case de reaproveitamento de material interno em planta siderúrgica: projeto
 coautoral que transformou descarte em insumo do processo, com triagem na
 origem, critério de descarte e responsáveis por área. Inclui registro em SQL
 e dashboard Streamlit com dados simulados.
+**🚀 [Demonstração ao vivo](https://iwsdymsfiejffu7nzejmuq.streamlit.app/)**
 `Python` · `SQL` · `Streamlit` · `Melhoria contínua`
 
 ### 🃏 [CardScan TCG](https://github.com/W4t-Dev/Cardscan-tcg)
