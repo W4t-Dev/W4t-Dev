@@ -25,6 +25,14 @@ mostra edição, raridade e preço em reais, e tem uma aba para analisar deck
 Scryfall. A ideia é um dia identificar a carta pela foto, com OCR e OpenCV.
 [Ver o app](https://w4t-dev-cardscan-tcg-app-bihhke.streamlit.app/)
 
+**[Inventário de Baia](https://github.com/W4t-Dev/inventario-baia)**
+Outro problema do dia a dia: quanto de sucata tem dentro de cada baia? No
+dia a dia o inventário é feito no olho, e a medição profissional só vem uma
+vez por ano. O app estima o peso a partir do enchimento da baia, do formato
+do monte e da densidade do material, devolve uma faixa em vez de um número
+único e guarda o histórico das medições.
+[Ver o app](https://inventario-baia-ljjkck46qkkvpqb5hgkftc.streamlit.app/)
+
 ## O que uso e o que estou estudando
 
 Python, SQL, Streamlit, JavaScript/React, Git e GitHub, OpenCV.
