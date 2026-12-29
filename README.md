@@ -17,9 +17,11 @@ e dashboard Streamlit com dados simulados.
 
 ### 🃏 [CardScan TCG](https://github.com/W4t-Dev/Cardscan-tcg)
 Identificador de cartas de Pokémon e Magic: The Gathering usando APIs
-públicas (TCGdex e Scryfall), com aba de decks que analisa preço total, curva
-de mana e distribuição de cores e tipos. Em evolução: OCR e OpenCV para
-identificar a carta pela foto.
+públicas (TCGdex e Scryfall), com preços em reais, aba de decks que analisa
+preço total, curva de mana e distribuição de cores e tipos, e decks salvos
+com exportação/importação. Em evolução: OCR e OpenCV para identificar a
+carta pela foto.
+**🚀 [Demonstração ao vivo](https://w4t-dev-cardscan-tcg-app-bihhke.streamlit.app/)**
 `Python` · `Streamlit` · `APIs REST` · `OpenCV`
 
 ## 🛠️ Tecnologias
