@@ -31,9 +31,9 @@ Python · SQL · Streamlit · JavaScript/React · Git/GitHub · OpenCV · Power 
 ## 🎯 Agora
 
 - Plano de 90 dias: SQL → Power BI → FastAPI, evoluindo os projetos acima
-- Buscando oportunidades em desenvolvimento e dados para a indústria
+- Evoluindo em desenvolvimento e dados para a indústria
 
 ## 📫 Contato
 
-- LinkedIn: em breve
+- LinkedIn: [igor-costa-de-oliveira](https://www.linkedin.com/in/igor-costa-de-oliveira)
 - GitHub: [@W4t-Dev](https://github.com/W4t-Dev)
